@@ -1,6 +1,6 @@
-# System Design Interview Preparation
+# System Design Notes
 
-A comprehensive collection of system design solutions for technical interviews. Each design follows a structured approach covering requirements, architecture, data modeling, scalability, and trade-offs.
+Six written system designs, prepared as interview study material. They are paper designs, and the scale figures in them are assumptions for the exercise. Each design follows a structured approach covering requirements, architecture, data modeling, scalability, and trade-offs.
 
 ## Overview
 
